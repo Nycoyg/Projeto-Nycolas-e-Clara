@@ -1,0 +1,1 @@
+zip -r geladeira-inteligente.zip geladeira-inteligente/
